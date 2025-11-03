@@ -4,4 +4,4 @@ Welcome to the sc_musicengine wiki!
 
 ### Handling Note Accidentals in first midi octave
 
-#### [Obtaining MIDI note values from note name string](https://github.com/iamsiriil/sc_musicengine/wiki/Obtaining-MIDI-note-values-from-note-name-string)
+#### 1. [Obtaining MIDI note values from note name string](https://github.com/iamsiriil/sc_musicengine/wiki/Obtaining-MIDI-note-values-from-note-name-string)
