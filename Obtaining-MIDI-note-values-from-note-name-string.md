@@ -48,7 +48,7 @@ Finally we add the accidental value to the midi value:
 
 Depending on whether accidental is positive or negative, this addition will work as an addition or subtraction.
 
-### Complete examples
+## Complete examples
 
 ```supercollider
 ~note1 = "F#";
@@ -71,10 +71,10 @@ if (~accidental.includes($b) {
 ```
 
 ```supercollider
-~note1 = "Eb";
+~note2 = "Eb";
 
-~note       = ~note1[0];   // E
-~accidental = ~note1[1..]; // b
+~note       = ~note2[0];   // E
+~accidental = ~note2[1..]; // b
 
 if (~accidental.includes($b) {
     ~accidental = ~accidental.size * -1; // value: -1
