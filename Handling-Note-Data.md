@@ -50,8 +50,9 @@ Finally we add the accidental value to the midi value:
 midi = midi + accidental;
 ```
 
-Depending on whether accidental is positive or negative, this addition will work as an addition or subtraction:
+Depending on whether accidental is positive or negative, this addition will work as an addition or subtraction.
 
+### Complete examples
 
 ```supercollider
 ~note1 = "F#";
