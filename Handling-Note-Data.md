@@ -1,4 +1,4 @@
-## Handling Note Accidentals
+## Handling Note Accidentals in first midi octave
 
 Given the reference data:
 
