@@ -28,7 +28,7 @@ We separate the note from the accidental
 We get the ~name index, and use it to match the corresponding midi note:
 
 ```supercollider
-~index = ~names.indexOf(~note);
+~index = ~names.indexOf(~note.asSymbol);
 ~midi  = ~notes[~index];
 ```
 
@@ -52,5 +52,45 @@ midi = midi + accidental;
 
 Depending on whether accidental is positive or negative, this addition will work as an addition or subtraction:
 
+
+```supercollider
+~note1 = "F#";
+
+~note       = ~note1[0];   // F
+~accidental = ~note1[1..]; // #
+
+if (~accidental.includes($b) {
+    ~accidental = ~accidental.size * -1;
+} {
+     ~accidental = ~accidental.size;     // value: 1
+};
+
+~index = ~names.indexOf(~note.asSymbol); // index: 3
+~midi  = ~notes[~index];                 // midi note: 5
+
+~midi = ~midi + accidental;              // midi note: 6
+
+// F# = midi note 6
+```
+
+```supercollider
+~note1 = "Eb";
+
+~note       = ~note1[0];   // E
+~accidental = ~note1[1..]; // b
+
+if (~accidental.includes($b) {
+    ~accidental = ~accidental.size * -1; // value: -1
+} {
+     ~accidental = ~accidental.size;
+};
+
+~index = ~names.indexOf(~note.asSymbol); // index: 2
+~midi  = ~notes[~index];                 // midi note: 4
+
+~midi = ~midi + accidental;              // midi note: 3
+
+// Eb = midi note 3
+```
 
 ### 2. Getting accidental from midi note and note name
