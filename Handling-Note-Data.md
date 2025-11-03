@@ -25,13 +25,6 @@ We separate the note from the accidental
 ~accidental = "#"; // ~note1[1..]
 ```
 
-We get the ~name index, and use it to match the corresponding midi note:
-
-```supercollider
-~index = ~names.indexOf(~note.asSymbol);
-~midi  = ~notes[~index];
-```
-
 We get the size of ~accidental, which corresponds to how much we have to add to the ~midi value:
 
 ```supercollider
@@ -42,6 +35,13 @@ If the accidentals consist of flats we turn it into a negative number:
 
 ```supercollider
 ~accidental = ~accidental.size * -1;
+```
+
+We get the ~name index, and use it to match the corresponding midi note:
+
+```supercollider
+~index = ~names.indexOf(~note.asSymbol);
+~midi  = ~notes[~index];
 ```
 
 Finally we add the accidental value to the midi value:
