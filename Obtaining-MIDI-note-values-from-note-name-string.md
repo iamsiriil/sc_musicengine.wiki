@@ -20,32 +20,32 @@ We separate the note from the accidental
 ~accidental = "#"; // ~note1[1..]
 ```
 
-We get the size of ~accidental, which corresponds to how much we have to add to the ~midi value:
+We get the size of `~accidental`, which corresponds to how much we have to add to the `~midi` value
 
 ```supercollider
 ~accidental = ~accidental.size;
 ```
 
-If the accidentals consist of flats we turn it into a negative number:
+If the accidentals consist of flats we turn it into a negative number
 
 ```supercollider
 ~accidental = ~accidental.size * -1;
 ```
 
-We get the ~name index, and use it to match the corresponding midi note:
+We get the `~name` index, and use it to match the corresponding midi note
 
 ```supercollider
 ~index = ~names.indexOf(~note.asSymbol);
 ~midi  = ~notes[~index];
 ```
 
-Finally we add the accidental value to the midi value:
+Finally we add the accidental value to the midi value
 
 ```supercollider
 ~midi = ~midi + ~accidental;
 ```
 
-Depending on whether accidental is positive or negative, this addition will work as an addition or subtraction.
+Depending on whether accidental is positive or negative, this addition will add to, or subtract from, the initial midi value.
 
 ## Complete examples
 
