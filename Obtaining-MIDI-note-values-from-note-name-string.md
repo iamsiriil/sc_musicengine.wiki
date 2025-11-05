@@ -64,7 +64,7 @@ if (~accidental.includes($b) {
 ~index = ~names.indexOf(~note.asSymbol); // index: 3
 ~midi  = ~notes[~index];                 // midi note: 5
 
-~midi = ~midi + accidental;              // midi note: 6
+~midi = ~midi + ~accidental;             // midi note: 6
 
 // F# = midi note 6
 ```
@@ -84,7 +84,7 @@ if (~accidental.includes($b) {
 ~index = ~names.indexOf(~note.asSymbol); // index: 2
 ~midi  = ~notes[~index];                 // midi note: 4
 
-~midi = ~midi + accidental;              // midi note: 3
+~midi = ~midi + ~accidental;             // midi note: 3
 
 // Eb = midi note 3
 ```
