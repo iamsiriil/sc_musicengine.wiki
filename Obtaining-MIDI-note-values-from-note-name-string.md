@@ -5,9 +5,8 @@ Given the reference data:
 ~notes = [0, 2, 4, 5, 7, 9, 11]
 ```
 
-and given a string with a note name;
+and given a string with a note name:
 
-Given a string:
 
 ```supercollider
 ~note1 = "F#";
