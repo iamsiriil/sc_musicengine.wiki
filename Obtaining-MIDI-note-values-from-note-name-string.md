@@ -58,7 +58,7 @@ Depending on whether accidental is positive or negative, this addition will add 
 if (~accidental.includes($b) {
     ~accidental = ~accidental.size * -1;
 } {
-     ~accidental = ~accidental.size;     // value: 1
+    ~accidental = ~accidental.size;      // value: 1
 };
 
 ~index = ~names.indexOf(~note.asSymbol); // index: 3
@@ -78,7 +78,7 @@ if (~accidental.includes($b) {
 if (~accidental.includes($b) {
     ~accidental = ~accidental.size * -1; // value: -1
 } {
-     ~accidental = ~accidental.size;
+    ~accidental = ~accidental.size;
 };
 
 ~index = ~names.indexOf(~note.asSymbol); // index: 2
