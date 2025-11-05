@@ -16,8 +16,8 @@ and given a string with a note name:
 We separate the note from the accidental
 
 ```supercollider
-~note       = "F"; // ~note1[0]
-~accidental = "#"; // ~note1[1..]
+~note       = ~note1[0];   // F
+~accidental = ~note1[1..]; // #
 ```
 
 We get the size of `~accidental`, which corresponds to how much we have to add to the `~midi` value
