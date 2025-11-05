@@ -10,7 +10,7 @@ and given a string with a note name:
 
 ```supercollider
 ~note1 = "F#";
-~note2 = "Eb";
+~note2 = "Ebb";
 ```
 
 We separate the note from the accidental
@@ -52,7 +52,7 @@ Depending on whether accidental is positive or negative, this addition will add 
 ```supercollider
 ~note1 = "F#";
 
-~note       = ~note1[0];   // F
+~base       = ~note1[0];   // F
 ~accidental = ~note1[1..]; // #
 
 if (~accidental.includes($b) {
@@ -61,7 +61,7 @@ if (~accidental.includes($b) {
     ~accidental = ~accidental.size;      // value: 1
 };
 
-~index = ~names.indexOf(~note.asSymbol); // index: 3
+~index = ~names.indexOf(~base.asSymbol); // index: 3
 ~midi  = ~notes[~index];                 // midi note: 5
 
 ~midi = ~midi + ~accidental;             // midi note: 6
@@ -70,21 +70,21 @@ if (~accidental.includes($b) {
 ```
 
 ```supercollider
-~note2 = "Eb";
+~note2 = "Ebb";
 
-~note       = ~note2[0];   // E
-~accidental = ~note2[1..]; // b
+~base       = ~note2[0];   // E
+~accidental = ~note2[1..]; // bb
 
 if (~accidental.includes($b) {
-    ~accidental = ~accidental.size * -1; // value: -1
+    ~accidental = ~accidental.size * -1; // value: -2
 } {
     ~accidental = ~accidental.size;
 };
 
-~index = ~names.indexOf(~note.asSymbol); // index: 2
+~index = ~names.indexOf(~base.asSymbol); // index: 2
 ~midi  = ~notes[~index];                 // midi note: 4
 
-~midi = ~midi + ~accidental;             // midi note: 3
+~midi = ~midi + ~accidental;             // midi note: 2
 
-// Eb = midi note 3
+// Eb = midi note 2
 ```
