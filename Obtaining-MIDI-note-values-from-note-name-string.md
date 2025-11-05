@@ -16,7 +16,7 @@ and given a string with a note name:
 We separate the note from the accidental
 
 ```supercollider
-~note       = ~note1[0];   // F
+~base       = ~note1[0];   // F
 ~accidental = ~note1[1..]; // #
 ```
 
@@ -35,7 +35,7 @@ If the accidentals consist of flats we turn it into a negative number
 We get the `~name` index, and use it to match the corresponding midi note
 
 ```supercollider
-~index = ~names.indexOf(~note.asSymbol);
+~index = ~names.indexOf(~base.asSymbol);
 ~midi  = ~notes[~index];
 ```
 
