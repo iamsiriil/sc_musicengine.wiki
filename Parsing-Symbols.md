@@ -35,6 +35,6 @@ flowchart TD
  s11 -->|Is Not Valid|s14
  s14 --> s15
  s12 --> s13
- s16([... Continue ...])
+ s16([Continue])
  s13 --> s16
 ```
