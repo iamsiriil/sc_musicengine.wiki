@@ -9,6 +9,6 @@ flowchart TD
  s2 --> s3
  s4{Test Root}
  s3 --> s4 
- s5[Error]
- s4 -[Not Valid]-> s5
+ s5[Throw Error Message]
+ s4 -->|Not Valid|s5
 ```
