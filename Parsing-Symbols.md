@@ -17,4 +17,8 @@ flowchart TD
  s8[Check Aliases Dictionary]
  s6 -->|Found|s7
  s6 -->|Not Found|s8
+ s9[Get Normalized Symbol]
+ s10[Break Symbol Into Degrees]
+ s8 -->|Found|s9
+ s8 -->|Not Found|s10
 ```
