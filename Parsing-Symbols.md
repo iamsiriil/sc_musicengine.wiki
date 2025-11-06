@@ -33,8 +33,8 @@ flowchart TD
  s13[Get Note and Name Offsets]
  s14[Throw Error Message]
  s15([STOP])
- s11 -->|Is Not Valid|s14
  s11 -->|Is Valid|s13
+ s11 -->|Is Not Valid|s14
  s14 --> s15
  s12 --> s13
 ```
