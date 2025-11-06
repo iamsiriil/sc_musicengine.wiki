@@ -12,13 +12,13 @@ flowchart TD
  s4{Test Root}
  s3 --> s4 
  s5[Throw Error Message]
- s6{Check<br>Symbol Register}
+ s6{Check<br>Symbol<br>Register}
  s4 -->|Is Not Valid|s5
  s4 -->|Is Valid|s6
  sE([STOP])
  s5 --> sE
  s7[Get Normalized Symbol]
- s8{Check<br>Symbol Aliases}
+ s8{Check<br>Symbol<br>Aliases}
  s6 -->|Found|s7
  s6 -->|Not Found|s8
  s10[Break Symbol Into Degrees]
