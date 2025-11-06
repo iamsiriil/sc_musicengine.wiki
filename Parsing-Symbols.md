@@ -2,7 +2,9 @@
 
 ```mermaid
 flowchart TD
+ s0([START])
  s1[/Input Symbol/]
+ s0 --> s1
  s2[Separate Root from Symbol]
  s1 --> s2
  s3[Test Root]
@@ -13,6 +15,8 @@ flowchart TD
  s6[Check Register for User Defined Symbols]
  s4 -->|Is Not Valid|s5
  s4 -->|Is Valid|s6
+ sE([STOP])
+ s5 --> sE
  s7[Get Normalized Symbol]
  s8[Check Aliases Dictionary]
  s6 -->|Found|s7
