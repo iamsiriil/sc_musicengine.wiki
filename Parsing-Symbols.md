@@ -12,13 +12,13 @@ flowchart TD
  s4{Test Root}
  s3 --> s4 
  s5[Throw Error Message]
- s6{Check Register for User Defined Symbols}
+ s6{Check Register}
  s4 -->|Is Not Valid|s5
  s4 -->|Is Valid|s6
  sE([STOP])
  s5 --> sE
  s7[Get Normalized Symbol]
- s8{Check Aliases Dictionary}
+ s8{Check Aliases}
  s6 -->|Found|s7
  s6 -->|Not Found|s8
  s9[Get Normalized Symbol]
