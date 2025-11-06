@@ -1,7 +1,7 @@
 ## Parsing Sequence
 
 ```mermaid
-flowchart TD
+flowchart LR
  s0([START])
  s1[/Input Symbol/]
  s0 --> s1
