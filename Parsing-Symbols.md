@@ -28,7 +28,6 @@ flowchart TD
  s10 --> s11
  s12["Break Symbol Into Degrees (No Need For Testing)"]
  s7 --> s12
- s9 --> s12
  s13[Get Note and Name Offsets]
  s14[Throw Error Message]
  s15([STOP])
