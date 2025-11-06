@@ -10,5 +10,7 @@ flowchart TD
  s4{Test Root}
  s3 --> s4 
  s5[Throw Error Message]
- s4 -->|Not Valid|s5
+ s4 -->|Is Not Valid|s5
+ s6[Check Register for User Defined Symbols]
+ s5 -->|Is Valid|s6
 ```
