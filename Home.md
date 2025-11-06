@@ -8,4 +8,4 @@ Welcome to the sc_musicengine wiki!
 
 ### MESymbols
 
-* Parsing symbols
+* [Parsing Symbols](https://github.com/iamsiriil/sc_musicengine/wiki/Parsing-Symbols)
