@@ -18,7 +18,7 @@ flowchart TD
  sE([STOP])
  s5 --> sE
  s7[Get Normalized Symbol]
- s8{Check Symbol Aliases}
+ s8{"Check\nSymbol\nAliases"}
  s6 -->|Found|s7
  s6 -->|Not Found|s8
  s10[Break Symbol Into Degrees]
