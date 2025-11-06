@@ -12,5 +12,5 @@ flowchart TD
  s5[Throw Error Message]
  s4 -->|Is Not Valid|s5
  s6[Check Register for User Defined Symbols]
- s5 -->|Is Valid|s6
+ s4 -->|Is Valid|s6
 ```
