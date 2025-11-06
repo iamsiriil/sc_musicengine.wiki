@@ -25,4 +25,7 @@ flowchart TD
  s10[Break Symbol Into Degrees]
  s8 -->|Found|s9
  s8 -->|Not Found|s10
+ s11[Test Degrees]
+ s10 --> s11
+ s12[Get Note and Name Offsets]
 ```
