@@ -31,6 +31,6 @@ flowchart TD
  s7 --> s12
  s9 --> s12
  s13[Get Note and Name Offsets]
- s10 --> s13
+ s11 --> s13
  s12 --> s13
 ```
