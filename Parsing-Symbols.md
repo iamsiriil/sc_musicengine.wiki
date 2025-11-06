@@ -2,5 +2,7 @@
 
 ```mermaid
 flowchart TD
- step1[/Input symbol/]
+ s1[/Input Symbol/]
+ s2[Separate Root from Symbol]
+ s1 --> s2
 ```
