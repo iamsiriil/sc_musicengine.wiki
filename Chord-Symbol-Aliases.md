@@ -8,4 +8,6 @@
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Diminished triad | o5, 05, Dim, Dim5, dim, dim5 | m3P5 |
+| Diminished | o5, 05, Dim, Dim5, dim, dim5 | m3d5 |
+| Minor | Min, min | m3P5 |
+| Major | Maj, maj, Italian, Ita, It, italian, ita, it | M3P5 |
