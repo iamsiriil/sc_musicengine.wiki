@@ -26,3 +26,38 @@
 | Minor seventh | | |
 | Dominant seventh | | |
 | Major seventh | | |
+
+## Sixth chords
+
+| Name | Alias | Normalized Symbol |
+|------|-------|-------------------|
+
+## Augmented sixth chords
+
+| Name | Alias | Normalized Symbol |
+|------|-------|-------------------|
+| Italian | | |
+| French | | |
+| German | | |
+
+## Suspended chords
+
+| Name | Alias | Normalized Symbol |
+|------|-------|-------------------|
+| Suspended 2nd | | |
+| Suspended 4th | | |
+
+## Ninth chords
+
+| Name | Alias | Normalized Symbol |
+|------|-------|-------------------|
+
+## Eleventh chords
+
+| Name | Alias | Normalized Symbol |
+|------|-------|-------------------|
+
+## Thirteenth chords
+
+| Name | Alias | Normalized Symbol |
+|------|-------|-------------------|
