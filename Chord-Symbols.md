@@ -54,9 +54,9 @@
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Minor seventh with major ninth | m79, Mi79, mi79, Min79, min79, -79 | m3P5m7M9 |
+| Minor seventh with major ninth | m79, Mi79, mi79, Min79, min79, -9, -79 | m3P5m7M9 |
 | Dominant seventh with major ninth | Dom9, dom9, Dom79, dom79, 9 | M3P5m7M9 |
-| Major seventh with major ninth | M79, Ma79, ma79, Maj79, maj79, ^79 | M3P5M7M9 |
+| Major seventh with major ninth | M79, Ma79, ma79, Maj79, maj79, ^9, ^79 | M3P5M7M9 |
 
 ## Eleventh chords
 
