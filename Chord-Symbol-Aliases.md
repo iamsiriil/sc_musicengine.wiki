@@ -8,10 +8,10 @@
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Diminished | o5, 05, Dim, Dim5, dim, dim5 | m3d5 |
-| Minor | Min, min, m, - | m3P5 |
-| Major | ""(1), Maj, maj, M, Neapolitan, Nap, Na, neapolitan, nap, na | M3P5 |
-| Augmented | Aug5, Aug, aug5, aug, +5, + | M3A5 |
+| Diminished | Dim, dim, Dim5, dim5, o5, 05, o, 0 | m3d5 |
+| Minor | m, Mi, mi, Min, min, - | m3P5 |
+| Major | ""(1), M, Ma, ma, Maj, maj, ^, Neapolitan, neapolitan, Nap, nap, Na, na | M3P5 |
+| Augmented | Aug, aug, Aug5, aug5, +5, + | M3A5 |
 
 
 (1): Note name without any symbol (e.g. C, F#, Bb, etc. default to the Major triad).
@@ -20,24 +20,27 @@
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Diminished seventh | o7, 07, Dim7, dim7 | m3d5d7 |
-| Half-diminished seventh | |
-| Minor seventh | | |
-| Dominant seventh | | |
-| Major seventh | | |
+| Diminished seventh | Dim7, dim7, o7, 07 | m3d5d7 |
+| Half-diminished seventh | m7o5, m705, Mi7o5, Mi705, mi7o5, mi705, Min7o5, Min705, min7o5, min705, -7o5, -705 | m3d5m7 |
+| Minor seventh | m7, Mi7, mi7, Min7, min7, -7 | m3P5m7 |
+| Minor-major seventh | mM7, MiMa7, mima7, MinMaj7, minmaj7, m^7, Mi^7, mi^7, Min^7, min^7, -^7 | m3P5M7 |
+| Dominant seventh | Dom, dom, Dom7, dom7, 7 | M3P5m7 |
+| Major seventh | M7, Ma7, ma7, Maj7, maj7, ^7 | M3P5M7 |
 
 ## Sixth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-
+| Major sixth | Ma6, ma6, Maj6, maj6, ^6 | M3P5M6 |
+| Minor sixth | Mi6, mi6, Min6, min6, -6 | m3P5M6 |
+ 
 ## Augmented sixth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Italian | Italian, Ita, It, italian, ita, it | d3d5 |
-| French | | |
-| German | | |
+| Italian | Italian, italian, Ita, ita, It, it | d3d5 |
+| French | French, french, Fre, fre, Fr, fr | M3d5m7 |
+| German | German, german, Ger, ger, Gr, gr | d3d5d7 |
 
 ## Suspended chords
 
