@@ -46,20 +46,30 @@
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Suspended 2nd | | |
-| Suspended 4th | | |
+| Suspended 2nd | Sus2, sus2 | M2P5 |
+| Suspended 4th | Sus4, sus4 | P4P5 |
+| Suspended 2nd and 4th | Sus24, sus24 | M2P4P5 |
 
 ## Ninth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
+| Minor seventh with major ninth | m79, Mi79, mi79, Min79, min79, -79 | m3P5m7M9 |
+| Dominant seventh with major ninth | Dom9, dom9, Dom79, dom79, 9 | M3P5m7M9 |
+| Major seventh with major ninth | M79, Ma79, ma79, Maj79, maj79, ^79 | M3P5M7M9 |
 
 ## Eleventh chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
+| Minor seventh with major ninth and perfect eleventh | m11, m711, Mi11, mi11, Mi711, mi711, Min11, min11, Min711, min711, -11 -711 | m3P5m7M9P11 |
+| Dominant seventh with major ninth and perfect eleventh | Dom11, dom11, Dom711, dom711, 11 | M3P5m7M9P11 |
+| Major seventh with major ninth and perfect eleventh | M11, M711, Ma11, ma11, Ma711, ma711, Maj11, maj11, Maj711, maj711, ^11, ^711 | M3P5M7M9P11 |
 
 ## Thirteenth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
+| Minor seventh with major ninth, perfect eleventh and major thirteenth | m13, m713, Mi13, mi13, Mi713, mi713, Min13, min13, Min713, min713, -13 -713 | m3P5m7M9P11M13 |
+| Dominant seventh with major ninth, perfect eleventh and major thirteenth | Dom13, dom13, Dom713, dom713, 13 | M3P5m7M9P11M13 |
+| Major seventh with major ninth, perfect eleventh and major thirteenth | M13, M713, Ma13, ma13, Ma713, ma713, Maj13, maj13, Maj713, maj713, ^13, ^713 | M3P5M7M9P11M13 |
