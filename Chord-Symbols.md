@@ -14,7 +14,7 @@
 | Augmented | Aug, aug, Aug5, aug5, +5, + | M3A5 |
 
 
-(1): Note name without any symbol (e.g. C, F#, Bb, etc. default to the Major triad).
+(1): Note name without any symbol (e.g. C, F#, Bb, etc.) default to the major triad.
 
 # Seventh chords
 
