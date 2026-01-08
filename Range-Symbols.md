@@ -18,7 +18,7 @@ Depending on the degree, an interval may be diminished, minor, perfect, major or
 | 3rd/10th, 6th/13th | d, m, M, A |
 | 4th/11th, 5th/12th | d, P, A |
 
-## Rules
+### Rules
 
 * Number of degrees may range from two to twelve. Two, being a single interval and twelve, a chromatic scale.
 
