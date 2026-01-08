@@ -1,10 +1,69 @@
-# Power chords
+## Verbose Symbols
+
+Range may be described by:
+* Referencing the root note (_A-G_), with or without a single accidental (_#_/_b_)
+* using a letter to describe interval quality (_d, m, P, M, A_) and
+* using an number to represent the degree (1-14)
+
+### Allowed Intervals
+
+Depending on the degree, an interval may be diminished, minor, perfect, major or augmented. Represented, respectively, with: d, m, P, M, A.
+
+| **Degree** | **Type** |
+|----------|-----------------------|
+| 1st      | A      |
+| 8th      | d, A   |
+| 2nd/9th | m, M, A |
+| 7th/14th | d, m, M |
+| 3rd/10th, 6th/13th | d, m, M, A |
+| 4th/11th, 5th/12th | d, P, A |
+
+## Rules
+
+* Number of degrees may range from two to twelve. Two, being a single interval and twelve, a chromatic scale.
+
+```supercollider
+~range = MENoteRange("CP5")                     // Power chord over F
+~range = MENoteRange("Cm2M2m3M3P4d5P5m6M6m7M7") // Chromatic scale over C
+```
+
+* Enharmonic degrees are not allowed (e.g., _A2_/_m3_, _m3_/_A9_, _A4_/_d5_, etc.).
+
+```supercollider
+~range = MENoteRange("Cm3P5M7A9"); // Both, m3 and A9, represent the same pitch
+```
+
+* Diminished seconds and augmented sevenths are not allowed, since they clash with the root.
+
+```supercollider
+~range = MENoteRange("Cm3P5A7"); // A7 and the root note are enharmonics
+```
+
+* Any root note is allowed, provided there's only 0 to 1 accidentals.
+
+```supercollider
+~range = MENoteRange("CbM3P5");  // Allowed
+~range = MENoteRange("AM3P5");   // Allowed
+~range = MENoteRange("E#M3P5");  // Allowed
+~range = MENoteRange("DbbM3P5"); // Not allowed
+```
+
+* Duplicate degrees are not allowed.
+
+```supercollider
+~range = MENoteRange("CbM3M3P5");  // Duplicate M3
+```
+
+## Aliases
+The alias system provides a more convenient way of specifying conventional symbols. A such, the following aliases are allowed:
+
+### Power chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
 | Power chord | 5 | P5|
 
-# Triads
+### Triads
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
@@ -16,7 +75,7 @@
 
 (1): Note name without any symbol (e.g. C, F#, Bb, etc.) default to the major triad.
 
-# Seventh chords
+### Seventh chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
@@ -27,14 +86,14 @@
 | Dominant seventh | Dom, dom, Dom7, dom7, 7 | M3P5m7 |
 | Major seventh | M7, Ma7, ma7, Maj7, maj7, ^7 | M3P5M7 |
 
-## Sixth chords
+### Sixth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
 | Major sixth | Ma6, ma6, Maj6, maj6, ^6 | M3P5M6 |
 | Minor sixth | Mi6, mi6, Min6, min6, -6 | m3P5M6 |
  
-## Augmented sixth chords
+### Augmented sixth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
@@ -42,7 +101,7 @@
 | French | French, french, Fre, fre, Fr, fr | M3d5m7 |
 | German | German, german, Ger, ger, Gr, gr | d3d5d7 |
 
-## Suspended chords
+### Suspended chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
@@ -50,7 +109,7 @@
 | Suspended 4th | Sus4, sus4 | P4P5 |
 | Suspended 2nd and 4th | Sus24, sus24 | M2P4P5 |
 
-## Ninth chords
+### Ninth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
@@ -58,7 +117,7 @@
 | Dominant seventh with major ninth | Dom9, dom9, Dom79, dom79, 9 | M3P5m7M9 |
 | Major seventh with major ninth | M79, Ma79, ma79, Maj79, maj79, ^9, ^79 | M3P5M7M9 |
 
-## Eleventh chords
+### Eleventh chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
@@ -66,7 +125,7 @@
 | Dominant seventh with major ninth and perfect eleventh | Dom11, dom11, Dom711, dom711, 11 | M3P5m7M9P11 |
 | Major seventh with major ninth and perfect eleventh | M11, M711, Ma11, ma11, Ma711, ma711, Maj11, maj11, Maj711, maj711, ^11, ^711 | M3P5M7M9P11 |
 
-## Thirteenth chords
+### Thirteenth chords
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
