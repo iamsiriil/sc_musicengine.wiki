@@ -7,7 +7,7 @@ Range may be described by:
 
 ### Allowed Intervals
 
-Depending on the degree, an interval may be diminished, minor, perfect, major or augmented. Represented, respectively, with: d, m, P, M, A.
+Depending on the degree, an interval may be diminished, minor, perfect, major or augmented. Represented, respectively, with d, m, P, M, A.
 
 | **Degree** | **Type** |
 |----------|-----------------------|
@@ -30,10 +30,10 @@ Depending on the degree, an interval may be diminished, minor, perfect, major or
 * Enharmonic degrees are not allowed (e.g., _A2_/_m3_, _m3_/_A9_, _A4_/_d5_, etc.).
 
 ```supercollider
-~range = MENoteRange("Cm3P5M7A9"); // Both, m3 and A9, represent the same pitch
+~range = MENoteRange("Cm3P5M7A9"); // Both, m3 and A9, represent the same note
 ```
 
-* Diminished seconds and augmented sevenths are not allowed, since they clash with the root.
+* Diminished seconds and augmented sevenths are not allowed, since they're enharmonics of the root.
 
 ```supercollider
 ~range = MENoteRange("Cm3P5A7"); // A7 and the root note are enharmonics
