@@ -11,12 +11,12 @@ Depending on the degree, an interval may be diminished, minor, perfect, major or
 
 | **Degree** | **Type** |
 |----------|-----------------------|
-| 1      | A      |
-| 8      | d, A   |
-| 2/9 | m, M, A |
-| 7/14 | d, m, M |
-| 3/10, 6/13 | d, m, M, A |
-| 4/11, 5/12 | d, P, A |
+| 1st      | A      |
+| 8th      | d, A   |
+| 2nd/9th | m, M, A |
+| 7th/14th | d, m, M |
+| 3rd/10th, 6th/13th | d, m, M, A |
+| 4th/11th, 5th/12th | d, P, A |
 
 ### Rules
 
