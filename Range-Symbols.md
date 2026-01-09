@@ -3,7 +3,7 @@
 Range may be described by:
 * Referencing the root note (_A-G_), with or without a single accidental (_#_/_b_)
 * using a letter to describe interval quality (_d, m, P, M, A_) and
-* using an number to represent the degree (1-14)
+* using a number to represent the degree (1-14)
 
 ### Allowed Intervals
 
