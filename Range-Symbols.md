@@ -1,4 +1,4 @@
-## Verbose Symbols
+## Verbose Syntax
 
 Range may be described by:
 * Referencing the root note (_A-G_), with or without a single accidental (_#_/_b_)
