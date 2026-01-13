@@ -7,7 +7,7 @@ Range may be described by:
 
 ### Allowed Intervals
 
-Depending on the degree, an interval may be diminished, minor, perfect, major or augmented. Represented, respectively, with d, m, P, M, A.
+Depending on the degree, an interval may be diminished, minor, perfect, major or augmented. Represented, respectively, by d, m, P, M, A.
 
 | **Degree** | **Type** |
 |----------|-----------------------|
@@ -20,7 +20,7 @@ Depending on the degree, an interval may be diminished, minor, perfect, major or
 
 ### Rules
 
-* Number of degrees may range from two to twelve. Two, being a single interval and twelve, a chromatic scale.
+* Number of degrees may range from two to eleven, not counting the root. Two, being a single interval and eleven, a chromatic scale.
 
 ```supercollider
 ~range = MENoteRange("CP5")                     // Power chord over F
