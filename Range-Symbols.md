@@ -55,7 +55,14 @@ Depending on the degree, an interval may be diminished, minor, perfect, major or
 ```
 
 ## Aliases
-The alias system provides a more convenient way of specifying conventional symbols. A such, the following aliases are allowed:
+The alias system provides a more convenient way of specifying conventional symbols. When generating a range, the user may use, either, the alias, or its verbose equivalent:
+
+```supercollider
+~range = MENoteRange("CMaj7");   // Major seventh chord over C
+~range = MENoteRange("CM3P5M7"); // Major seventh chord over C
+```
+
+As such, the following aliases are allowed:
 
 ### Power chords
 
