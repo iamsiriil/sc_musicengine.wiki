@@ -23,7 +23,7 @@ Depending on the degree, an interval may be diminished, minor, perfect, major or
 * Number of degrees may range from two to eleven, not counting the root. Two, being a single interval and eleven, a chromatic scale.
 
 ```supercollider
-~range = MENoteRange("CP5")                     // Power chord over F
+~range = MENoteRange("CP5")                     // Power chord over C
 ~range = MENoteRange("Cm2M2m3M3P4d5P5m6M6m7M7") // Chromatic scale over C
 ```
 
