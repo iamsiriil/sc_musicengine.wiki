@@ -66,13 +66,13 @@ As such, the following aliases are allowed:
 
 ### Power chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Perfect fifth | 5 | P5|
 
 ### Triads
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Diminished triad | Dim, dim, Dim5, dim5, o5, 05, o, 0 | m3d5 |
 | Minor triad | m, Mi, mi, Min, min, - | m3P5 |
@@ -84,7 +84,7 @@ As such, the following aliases are allowed:
 
 ### Seventh chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Diminished seventh | Dim7, dim7, o7, 07 | m3d5d7 |
 | Half-diminished seventh | m7o5, m705, Mi7o5, Mi705, mi7o5, mi705, Min7o5, Min705, min7o5, min705, -7o5, -705 | m3d5m7 |
@@ -95,14 +95,14 @@ As such, the following aliases are allowed:
 
 ### Sixth chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Major sixth | Ma6, ma6, Maj6, maj6, ^6 | M3P5M6 |
 | Minor sixth | Mi6, mi6, Min6, min6, -6 | m3P5M6 |
  
 ### Augmented sixth chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Italian | Italian, italian, Ita, ita, It, it | d3d5 |
 | French | French, french, Fre, fre, Fr, fr | M3d5m7 |
@@ -110,7 +110,7 @@ As such, the following aliases are allowed:
 
 ### Suspended chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Suspended 2nd | Sus2, sus2 | M2P5 |
 | Suspended 4th | Sus4, sus4 | P4P5 |
@@ -118,7 +118,7 @@ As such, the following aliases are allowed:
 
 ### Ninth chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Minor seventh with major ninth | m79, Mi79, mi79, Min79, min79, -9, -79 | m3P5m7M9 |
 | Dominant seventh with major ninth | Dom9, dom9, Dom79, dom79, 9 | M3P5m7M9 |
@@ -126,7 +126,7 @@ As such, the following aliases are allowed:
 
 ### Eleventh chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Minor seventh with major ninth and perfect eleventh | m11, m711, Mi11, mi11, Mi711, mi711, Min11, min11, Min711, min711, -11, -711 | m3P5m7M9P11 |
 | Dominant seventh with major ninth and perfect eleventh | Dom11, dom11, Dom711, dom711, 11 | M3P5m7M9P11 |
@@ -134,7 +134,7 @@ As such, the following aliases are allowed:
 
 ### Thirteenth chords
 
-| Name | Alias | Verbose Syntax |
+| Description | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Minor seventh with major ninth, perfect eleventh and major thirteenth | m13, m713, Mi13, mi13, Mi713, mi713, Min13, min13, Min713, min713, -13, -713 | m3P5m7M9P11M13 |
 | Dominant seventh with major ninth, perfect eleventh and major thirteenth | Dom13, dom13, Dom713, dom713, 13 | M3P5m7M9P11M13 |
