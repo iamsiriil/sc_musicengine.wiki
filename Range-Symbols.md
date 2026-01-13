@@ -68,16 +68,16 @@ As such, the following aliases are allowed:
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Power chord | 5 | P5|
+| Perfect fifth | 5 | P5|
 
 ### Triads
 
 | Name | Alias | Normalized Symbol |
 |------|-------|-------------------|
-| Diminished | Dim, dim, Dim5, dim5, o5, 05, o, 0 | m3d5 |
-| Minor | m, Mi, mi, Min, min, - | m3P5 |
-| Major | ""(1), M, Ma, ma, Maj, maj, ^, Neapolitan, neapolitan, Nap, nap, Na, na | M3P5 |
-| Augmented | Aug, aug, Aug5, aug5, +5, + | M3A5 |
+| Diminished triad | Dim, dim, Dim5, dim5, o5, 05, o, 0 | m3d5 |
+| Minor triad | m, Mi, mi, Min, min, - | m3P5 |
+| Major triad | ""(1), M, Ma, ma, Maj, maj, ^, Neapolitan, neapolitan, Nap, nap, Na, na | M3P5 |
+| Augmented triad | Aug, aug, Aug5, aug5, +5, + | M3A5 |
 
 
 (1): Note name without any symbol (e.g. C, F#, Bb, etc.) default to the major triad.
