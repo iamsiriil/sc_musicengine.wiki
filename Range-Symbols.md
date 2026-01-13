@@ -5,7 +5,7 @@ Range may be described by:
 * using a letter to describe interval quality (_d, m, P, M, A_) and
 * using a number to represent the degree (_1-14_)
 
-### Allowed Intervals
+### Allowed intervals
 
 Depending on the degree, an interval may be diminished, minor, perfect, major or augmented. Represented, respectively, by d, m, P, M, A.
 
