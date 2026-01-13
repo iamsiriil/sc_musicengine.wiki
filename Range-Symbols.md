@@ -66,13 +66,13 @@ As such, the following aliases are allowed:
 
 ### Power chords
 
-| Name | Alias | Normalized Symbol |
+| Name | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Perfect fifth | 5 | P5|
 
 ### Triads
 
-| Name | Alias | Normalized Symbol |
+| Name | Alias | Verbose Syntax |
 |------|-------|-------------------|
 | Diminished triad | Dim, dim, Dim5, dim5, o5, 05, o, 0 | m3d5 |
 | Minor triad | m, Mi, mi, Min, min, - | m3P5 |
