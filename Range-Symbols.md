@@ -80,7 +80,7 @@ As such, the following aliases are allowed:
 | Augmented triad | Aug, aug, Aug5, aug5, +5, + | M3A5 |
 
 
-(1): Note name without any symbol (e.g. C, F#, Bb, etc.) default to the major triad.
+(1): A root note without any symbol (e.g. C, F#, Bb, etc.) defaultas to the major triad.
 
 ### Seventh chords
 
