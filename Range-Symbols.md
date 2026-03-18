@@ -1,57 +1,74 @@
+## Description
+This document is a reference on how to write range symbols using the verbose syntax, as well as providing a listing of all aliases allowed in __MusicEngine__.
+
 ## Verbose Syntax
 
 Range may be described by:
-* Referencing the root note (_A-G_), with or without a single accidental (_#_/_b_)
+* Referencing the root note (_A-G_), with __0__ to __3__ accidentals accidentals (_#_/_b_)
 * using a letter to describe interval quality (_d, m, P, M, A_) and
 * using a number to represent the degree (_1-14_)
 
 ### Allowed intervals
 
-Depending on the degree, an interval may be diminished, minor, perfect, major or augmented. Represented, respectively, by d, m, P, M, A.
+Depending on the degree, an interval may be _d_ (diminished), _m_ (minor), _P_ (perfect), _M_ (major) or _A_ (augmented).
 
 | **Degree** | **Type** |
 |----------|-----------------------|
-| 1st      | A      |
-| 8th      | d, A   |
-| 2nd/9th | m, M, A |
-| 7th/14th | d, m, M |
-| 3rd/10th, 6th/13th | d, m, M, A |
-| 4th/11th, 5th/12th | d, P, A |
+| 1st      | _A_      |
+| 8th      | _d, A_   |
+| 2nd/9th | _m, M, A_ |
+| 7th/14th | _d, m, M_ |
+| 3rd/10th, 6th/13th | _d, m, M, A_ |
+| 4th/11th, 5th/12th | _d, P, A_ |
 
 ### Rules
 
-* Number of degrees may range from two to eleven, not counting the root. Two, being a single interval and eleven, a chromatic scale.
+* Number of degrees may range from __2__ to __12__, counting the root. Two, being a single interval and twelve, a chromatic scale:
 
 ```supercollider
-~range = MENoteRange("CP5")                     // Power chord over C
-~range = MENoteRange("Cm2M2m3M3P4d5P5m6M6m7M7") // Chromatic scale over C
+a = MENoteRange.new("F#P5");                     // Perfect five over F#
+b = MENoteRange.new("F#m2M2m3M3P4A4P5m6M6m7M7"); // Chromatic scale over F#
 ```
 
-* Enharmonic degrees are not allowed (e.g., _A2_/_m3_, _m3_/_A9_, _A4_/_d5_, etc.).
+* Enharmonic degrees are not allowed (e.g., _A2_/_m3_, _m3_/_A9_, _A4_/_d5_, etc.):
 
 ```supercollider
-~range = MENoteRange("Cm3P5M7A9"); // Both, m3 and A9, represent the same note
+r = MENoteRange.new("F#m3P5M7A9"); // ERROR: 0, 3, 3, 7, 11 contains enharmonics.
+// P1 = 0, A9 = 3, m3 = 3, P5 = 7, M7 = 11
 ```
 
-* Diminished seconds and augmented sevenths are not allowed, since they're enharmonics of the root.
+* Diminished seconds and augmented sevenths are not allowed, since they're enharmonics to the root:
 
 ```supercollider
-~range = MENoteRange("Cm3P5A7"); // A7 and the root note are enharmonics
+a = MENoteRange.new("F#m3P5A7");   // ERROR: A7, Is not a valid interval
+b = MENoteRange.new("F#m3P5M7d9"); // ERROR: d9, Is not a valid interval
 ```
 
-* Any root note is allowed, provided there's only 0 to 1 accidentals.
+* Any root note is allowed, provided there are only 0 to 3 accidentals:
 
 ```supercollider
-~range = MENoteRange("CbM3P5");  // Allowed
-~range = MENoteRange("AM3P5");   // Allowed
-~range = MENoteRange("E#M3P5");  // Allowed
-~range = MENoteRange("DbbM3P5"); // Not allowed
+a = MENoteRange.new("F-7");
+b = MENoteRange.new("F#-7");
+c = MENoteRange.new("F##-7");
+d = MENoteRange.new("F###-7");
+e = MENoteRange.new("F####-7"); // ERROR: F####, is not a valid root.
 ```
 
-* Duplicate degrees are not allowed.
+* Duplicated intervals are not allowed, since they're a form of enharmonics equivalents:
 
 ```supercollider
-~range = MENoteRange("CbM3M3P5");  // Duplicate M3
+r = MENoteRange.new("F#m3P5m3m7");  // ERROR: m3 is duplicate. Intervals must be unique.
+```
+
+* Intervals may be in any order since they're sorted internally by their numeric representation (_"m3P5m7M9"_ = _3.1, 5.2, 7.1, 9.3_).
+
+```supercollider
+a = MENoteRange.new("F#m7m3M9P5");
+​
+// Yields the exact same result as:
+b = MENoteRange.new("F#m3P5m7M9");
+​
+a == b; // true
 ```
 
 ## Aliases
